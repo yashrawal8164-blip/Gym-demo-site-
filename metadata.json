@@ -1,0 +1,6 @@
+{
+  "name": "Ironforge Fitness Club",
+  "description": "Build your strength and define your limits at Ironforge Fitness Club. Explore training programs, certified-style coaching demos, flexible memberships, gallery, and direct inquiry delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
